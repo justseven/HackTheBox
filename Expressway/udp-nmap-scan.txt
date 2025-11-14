@@ -1,0 +1,33 @@
+# Nmap 7.95 scan initiated Thu Nov 13 20:44:34 2025 as: /usr/lib/nmap/nmap --privileged -Pn -sU -sV -T3 --top-ports 25 -oN udp-nmap-scan.txt 10.10.11.87
+Nmap scan report for 10.10.11.87
+Host is up.
+
+PORT      STATE         SERVICE      VERSION
+53/udp    open|filtered domain
+67/udp    open|filtered dhcps
+68/udp    open|filtered dhcpc
+69/udp    open          tftp         Netkit tftpd or atftpd
+111/udp   open|filtered rpcbind
+123/udp   open|filtered ntp
+135/udp   open|filtered msrpc
+137/udp   open|filtered netbios-ns
+138/udp   open|filtered netbios-dgm
+139/udp   open|filtered netbios-ssn
+161/udp   open|filtered snmp
+162/udp   open|filtered snmptrap
+445/udp   open|filtered microsoft-ds
+500/udp   open          isakmp?
+514/udp   open|filtered syslog
+520/udp   open|filtered route
+631/udp   open|filtered ipp
+998/udp   open|filtered puparp
+1434/udp  open|filtered ms-sql-m
+1701/udp  open|filtered L2TP
+1900/udp  open|filtered upnp
+4500/udp  open|filtered nat-t-ike
+5353/udp  open|filtered zeroconf
+49152/udp open|filtered unknown
+49154/udp open|filtered unknown
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Nov 13 20:48:03 2025 -- 1 IP address (1 host up) scanned in 208.49 seconds

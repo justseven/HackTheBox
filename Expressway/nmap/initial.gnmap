@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Thu Nov 13 22:19:13 2025 as: /usr/lib/nmap/nmap --privileged -Pn -sC -sV -oA nmap/initial 10.10.11.87
+Host: 10.10.11.87 (expressway.htb)	Status: Up
+Host: 10.10.11.87 (expressway.htb)	Ports: 	Ignored State: filtered (1000)
+# Nmap done at Thu Nov 13 22:22:40 2025 -- 1 IP address (1 host up) scanned in 206.55 seconds
